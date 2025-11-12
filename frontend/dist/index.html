@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>EnviroNews</title>
+  <link rel="icon" href="/assets/favicon.png" />
+  <link rel="stylesheet" href="/assets/main.css" />
+</head>
+<body>
+  <div class="app">
+    <header class="topbar">
+      <div class="container">
+        <h1 class="logo">Enviro<span>News</span></h1>
+        <div class="right">환경 뉴스</div>
+      </div>
+    </header>
+
+    <main class="container main">
+      <section class="search-card">
+        <input id="q" class="search-input" placeholder="검색어를 입력하세요 (예: 기후, 미세먼지)" />
+        <button id="searchBtn" class="btn">검색</button>
+      </section>
+
+      <section class="org-links compact">
+        <div class="org-title">💚 환경 보호 단체 바로가기</div>
+        <div class="org-buttons">
+          <a href="https://www.worldwildlife.org/" target="_blank" class="org-btn">WWF</a>
+          <a href="https://www.greenpeace.org/" target="_blank" class="org-btn">Greenpeace</a>
+          <a href="https://kfem.or.kr/" target="_blank" class="org-btn">환경운동연합</a>
+          <a href="https://www.unep.org/" target="_blank" class="org-btn">UNEP</a>
+        </div>
+      </section>
+
+      <section class="more-section">
+        <button id="moreBtn" class="btn more">더보기 ▼</button>
+        <div id="moreContent" class="more-content hidden">
+          <div class="more-actions">
+            <button id="actionBtn" class="btn sub">🌱 환경 보호 실천하기</button>
+            <button id="orgBtn" class="btn sub">💚 환경단체 바로가기</button>
+          </div>
+          <div id="actionList" class="hidden action-list note">
+            <h3>개인이 할 수 있는 환경 보호 실천</h3>
+            <ul>
+              <li>일회용품 사용 줄이기 (컵, 봉투 줄이기)</li>
+              <li>대중교통과 자전거 이용하기</li>
+              <li>플라스틱 분리배출 잘하기</li>
+              <li>전기 절약(LED 사용, 불필요한 전원 차단)</li>
+              <li>지역 환경 캠페인 참여 및 후원</li>
+            </ul>
+          </div>
+          <div id="orgLinks" class="hidden org-links note">
+            <div class="org-title">💚 환경 보호 단체 바로가기</div>
+            <div class="org-buttons">
+              <a href="https://www.worldwildlife.org/" target="_blank" class="org-btn">WWF</a>
+              <a href="https://www.greenpeace.org/" target="_blank" class="org-btn">Greenpeace</a>
+              <a href="https://kfem.or.kr/" target="_blank" class="org-btn">환경운동연합</a>
+              <a href="https://www.unep.org/" target="_blank" class="org-btn">UNEP</a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="results" class="results">
+        <div class="note">검색어를 입력하고 검색을 눌러 최신 환경 뉴스를 확인하세요.</div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div class="container">© 2025 EnviroNews</div>
+    </footer>
+  </div>
+
+  <script src="/assets/main.js"></script>
+</body>
+</html>
